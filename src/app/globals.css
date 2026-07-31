@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FAFAF7;
+  --foreground: #1C1C1E;
+  --card: #FFFFFF;
+  --card-foreground: #1C1C1E;
+  --border: #E8E8E4;
+  --muted: #F3F3F0;
+  --muted-foreground: #6B6B6B;
+  --accent: #E8A427;
+  --accent-dark: #C4851A;
+  --accent-foreground: #FFFFFF;
+  --radius: 0.75rem;
+  --primary: #1C1C1E;
+  --primary-foreground: #FFFFFF;
+}
+
+.dark {
+  --background: #0F0F0E;
+  --foreground: #F5F5F0;
+  --card: #1A1A18;
+  --card-foreground: #F5F5F0;
+  --border: #2A2A28;
+  --muted: #1F1F1D;
+  --muted-foreground: #9B9B98;
+  --primary: #F5F5F0;
+  --primary-foreground: #1C1C1E;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.accent-gradient {
+  background: linear-gradient(135deg, #E8A427, #C4851A);
+}
+
+.card-base {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
